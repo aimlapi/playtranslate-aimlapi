@@ -77,6 +77,7 @@ class OpenAiRequestExtrasTest {
             OpenAiPreset.MISTRAL to ("mistral-small-2603" to """{"reasoning_effort":"none"}"""),
             OpenAiPreset.GROQ to ("openai/gpt-oss-20b" to """{"reasoning_effort":"low"}"""),
             OpenAiPreset.OPENROUTER to ("google/gemini-2.5-flash-lite" to "{}"),
+            OpenAiPreset.AIMLAPI to ("google/gemini-2.5-flash-lite" to "{}"),
             OpenAiPreset.CLAUDE to ("claude-sonnet-5" to """{"thinking":{"type":"disabled"}}"""),
             OpenAiPreset.INDEX_TRANSLATE to ("Index-Translate-35B-A3B" to """{"chat_template_kwargs":{"enable_thinking":false}}"""),
             OpenAiPreset.CUSTOM to ("gpt-6-luna" to "{}"),

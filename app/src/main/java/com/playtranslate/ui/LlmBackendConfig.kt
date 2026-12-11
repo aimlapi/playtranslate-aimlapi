@@ -130,8 +130,8 @@ object LlmBackendConfigs {
         ServiceType.OPENAI -> when (preset) {
             OpenAiPreset.INDEX_TRANSLATE -> R.string.llm_backend_index_translate_note
             OpenAiPreset.OPENAI, OpenAiPreset.DEEPSEEK, OpenAiPreset.MISTRAL,
-            OpenAiPreset.GROQ, OpenAiPreset.OPENROUTER, OpenAiPreset.CLAUDE,
-            OpenAiPreset.CUSTOM -> null
+            OpenAiPreset.GROQ, OpenAiPreset.OPENROUTER, OpenAiPreset.AIMLAPI,
+            OpenAiPreset.CLAUDE, OpenAiPreset.CUSTOM -> null
         }
         ServiceType.GEMINI -> null
         // DeepL and Lingva don't route through this screen.
@@ -145,7 +145,7 @@ object LlmBackendConfigs {
      * `AIza`-prefixed.
      *
      * Groq issues `gsk_`, OpenRouter `sk-or-v1-` and Anthropic `sk-ant-`.
-     * Mistral's are not
+     * Mistral's and AI/ML API's are not
      * prefixed at all, and CUSTOM can point at anyone — a raw JWT (MiniMax),
      * an opaque token, anything. Those two show no placeholder rather than an
      * `sk-...` that would have the user hunting for a key they don't have.
@@ -164,7 +164,8 @@ object LlmBackendConfigs {
             OpenAiPreset.OPENROUTER -> "sk-or-v1-..."
             OpenAiPreset.CLAUDE -> "sk-ant-..."
             // Index-Translate takes no key; its page shows no key field.
-            OpenAiPreset.MISTRAL, OpenAiPreset.INDEX_TRANSLATE, OpenAiPreset.CUSTOM -> ""
+            OpenAiPreset.MISTRAL, OpenAiPreset.AIMLAPI, OpenAiPreset.INDEX_TRANSLATE,
+            OpenAiPreset.CUSTOM -> ""
         }
         // DeepL and Lingva don't route through this screen.
         ServiceType.DEEPL, ServiceType.LINGVA -> ""
@@ -182,6 +183,7 @@ object LlmBackendConfigs {
             OpenAiPreset.MISTRAL -> "https://console.mistral.ai/api-keys"
             OpenAiPreset.GROQ -> "https://console.groq.com/keys"
             OpenAiPreset.OPENROUTER -> "https://openrouter.ai/keys"
+            OpenAiPreset.AIMLAPI -> "https://aimlapi.com/app/keys"
             OpenAiPreset.CLAUDE -> "https://platform.claude.com/settings/keys"
             OpenAiPreset.OPENAI, OpenAiPreset.CUSTOM -> "https://platform.openai.com/api-keys"
             // No key to get; its page hides the link.

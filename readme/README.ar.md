@@ -183,6 +183,7 @@
 - ‏**Mistral**: احصل على المفتاح من [console.mistral.ai](https://console.mistral.ai/api-keys)، ثم اختر النموذج داخل التطبيق
 - ‏**Groq**: احصل على المفتاح من [console.groq.com](https://console.groq.com/keys)، ثم اختر النموذج داخل التطبيق
 - ‏**OpenRouter**: احصل على المفتاح من [openrouter.ai](https://openrouter.ai/keys)، ثم اختر النموذج داخل التطبيق
+- ‏**AI/ML API**: احصل على المفتاح من [aimlapi.com](https://aimlapi.com/app/keys)، ثم اختر النموذج داخل التطبيق
 - ‏**Claude**: احصل على المفتاح من [platform.claude.com](https://platform.claude.com/settings/keys)، ثم اختر النموذج داخل التطبيق
 - ‏**Bilibili Index-Translate**: خدمة مجانية لا تحتاج إلى مفتاح API، متاحة على [index-translate.bilibili.com](https://github.com/bilibili/Index-Translate)، وقد تكون مؤقتة
 - **مخصص**: أي خادم آخر متوافق مع واجهة OpenAI، وما عليك إلا إدخال عنوان URL الخاص بخادمك

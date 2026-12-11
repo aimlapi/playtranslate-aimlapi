@@ -185,6 +185,7 @@ class ReasoningControlsTest {
             OpenAiPreset.OPENAI to listOf("gpt-6-luna", "o3", "chat-latest", "gpt-5.5-pro"),
             OpenAiPreset.GROQ to listOf("openai/gpt-oss-20b", "qwen/qwen3.8-27b", "qwen/qwen3.6-27b"),
             OpenAiPreset.OPENROUTER to listOf("google/gemini-2.5-flash-lite"),
+            OpenAiPreset.AIMLAPI to listOf("google/gemini-2.5-flash-lite"),
             OpenAiPreset.DEEPSEEK to listOf("deepseek-flash"),
             OpenAiPreset.CLAUDE to listOf("claude-sonnet-5", "claude-sonnet-5-5", "claude-opus-5-5"),
             OpenAiPreset.MISTRAL to listOf("mistral-small-2603", "codestral-2508"),

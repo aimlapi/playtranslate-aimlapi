@@ -2511,6 +2511,10 @@ class Prefs internal constructor(
         // same small/fast/cheap tier we default to on Gemini, and holds up
         // on CJK short text far better than the cheaper open models.
         const val DEFAULT_OPENROUTER_MODEL = "google/gemini-2.5-flash-lite"
+        // AI/ML API ids are provider-namespaced too, and the catalog lists
+        // the same flash-lite as a chat-completions model, so the reasoning
+        // above holds: the small/fast/cheap tier we default to everywhere.
+        const val DEFAULT_AIMLAPI_MODEL   = "google/gemini-2.5-flash-lite"
         /** Claude's fast tier, matching every other preset's default (flash,
          *  small, lite). Haiku 4.5 thinks only when a request asks it to, and
          *  did the Thor's test screens in 1.9-3.1 s where Sonnet 5 with

@@ -49,7 +49,7 @@ enum class ThinkingCatalog {
             OpenAiPreset.DEEPSEEK -> DEEPSEEK
             OpenAiPreset.OPENROUTER -> OPENROUTER
             OpenAiPreset.CLAUDE -> CLAUDE
-            OpenAiPreset.OPENAI, OpenAiPreset.MISTRAL, OpenAiPreset.GROQ,
+            OpenAiPreset.OPENAI, OpenAiPreset.MISTRAL, OpenAiPreset.GROQ, OpenAiPreset.AIMLAPI,
             OpenAiPreset.INDEX_TRANSLATE, OpenAiPreset.CUSTOM -> null
         }
 

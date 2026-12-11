@@ -181,6 +181,7 @@ PlayTranslate переводит с **26 языков игры** (на них н
 - **Mistral**: [console.mistral.ai](https://console.mistral.ai/api-keys) — модель выбирается прямо в приложении
 - **Groq**: [console.groq.com](https://console.groq.com/keys) — модель выбирается прямо в приложении
 - **OpenRouter**: [openrouter.ai](https://openrouter.ai/keys) — модель выбирается прямо в приложении
+- **AI/ML API**: [aimlapi.com](https://aimlapi.com/app/keys) — модель выбирается прямо в приложении
 - **Claude**: [platform.claude.com](https://platform.claude.com/settings/keys) — модель выбирается прямо в приложении
 - **Bilibili Index-Translate**: [index-translate.bilibili.com](https://github.com/bilibili/Index-Translate) — бесплатно, без API-ключа. Доступ может быть временным
 - **Свой**: любой другой сервис с API, совместимым с OpenAI, — укажите URL вашего сервера

@@ -149,6 +149,7 @@ object OnlineBackendFactory {
         OpenAiPreset.MISTRAL -> OnlineServiceStore.MISTRAL_BASE_URL
         OpenAiPreset.GROQ -> OnlineServiceStore.GROQ_BASE_URL
         OpenAiPreset.OPENROUTER -> OnlineServiceStore.OPENROUTER_BASE_URL
+        OpenAiPreset.AIMLAPI -> OnlineServiceStore.AIMLAPI_BASE_URL
         OpenAiPreset.CLAUDE -> OnlineServiceStore.CLAUDE_BASE_URL
         OpenAiPreset.INDEX_TRANSLATE -> OnlineServiceStore.INDEX_TRANSLATE_BASE_URL
         OpenAiPreset.CUSTOM -> instance.baseUrl.ifBlank { Prefs.DEFAULT_OPENAI_BASE_URL }
@@ -161,6 +162,7 @@ object OnlineBackendFactory {
             OpenAiPreset.MISTRAL -> Prefs.DEFAULT_MISTRAL_MODEL
             OpenAiPreset.GROQ -> Prefs.DEFAULT_GROQ_MODEL
             OpenAiPreset.OPENROUTER -> Prefs.DEFAULT_OPENROUTER_MODEL
+            OpenAiPreset.AIMLAPI -> Prefs.DEFAULT_AIMLAPI_MODEL
             OpenAiPreset.CLAUDE -> Prefs.DEFAULT_CLAUDE_MODEL
             OpenAiPreset.INDEX_TRANSLATE -> Prefs.DEFAULT_INDEX_TRANSLATE_MODEL
             OpenAiPreset.OPENAI, OpenAiPreset.CUSTOM -> Prefs.DEFAULT_OPENAI_MODEL
@@ -169,12 +171,13 @@ object OnlineBackendFactory {
     }
 
     /** Path, relative to the base URL, whose 401 tells us a key is bad.
-     *  Everyone authenticates /models — except OpenRouter, which serves it
-     *  publicly, so a 200 there says nothing about the key (see
+     *  Everyone authenticates /models — except OpenRouter and AI/ML API,
+     *  which serve it publicly, so a 200 there says nothing about the key (see
      *  [OpenAiBackend.validateKey], which independently guards against this
      *  for user-entered CUSTOM endpoints, where the dialect is unknowable). */
     private fun keyProbePathFor(preset: OpenAiPreset): String = when (preset) {
         OpenAiPreset.OPENROUTER -> OnlineServiceStore.OPENROUTER_KEY_PROBE_PATH
+        OpenAiPreset.AIMLAPI -> OnlineServiceStore.AIMLAPI_KEY_PROBE_PATH
         else -> "/models"
     }
 
@@ -256,6 +259,7 @@ object OnlineBackendFactory {
         OpenAiPreset.MISTRAL -> context.getString(R.string.mistral_display_name)
         OpenAiPreset.GROQ -> context.getString(R.string.groq_display_name)
         OpenAiPreset.OPENROUTER -> context.getString(R.string.openrouter_display_name)
+        OpenAiPreset.AIMLAPI -> context.getString(R.string.aimlapi_display_name)
         OpenAiPreset.CLAUDE -> context.getString(R.string.claude_display_name)
         OpenAiPreset.INDEX_TRANSLATE -> context.getString(R.string.index_translate_display_name)
         OpenAiPreset.CUSTOM -> context.getString(R.string.llm_backend_preset_custom)

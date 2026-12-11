@@ -83,14 +83,14 @@ class IndexTranslateServiceUiTest {
         assertEquals("No account required", ctx.getString(entry.account.labelRes))
         assertTrue("LLM chip", entry.type.isLlm)
         assertEquals(
-            "DeepSeek, Mistral, Groq, OpenRouter, Claude, Custom",
+            "DeepSeek, Mistral, Groq, OpenRouter, AI/ML API, Claude, Custom",
             AddOnlineServiceActivity.openAiPresetList(ctx),
         )
     }
 
     @Test fun `the services page Add row names it as its own entry`() {
         assertEquals(
-            "OpenAI (DeepSeek, Mistral, Groq, OpenRouter, Claude, Custom), Gemini, " +
+            "OpenAI (DeepSeek, Mistral, Groq, OpenRouter, AI/ML API, Claude, Custom), Gemini, " +
                 "Bilibili Index-Translate, DeepL, Lingva",
             AddOnlineServiceActivity.CATALOG.joinToString(", ") {
                 AddOnlineServiceActivity.catalogTitle(ctx, it)

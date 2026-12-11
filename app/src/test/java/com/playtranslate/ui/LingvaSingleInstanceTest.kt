@@ -168,7 +168,7 @@ class LingvaSingleInstanceTest {
     }
 
     private val withoutLingva =
-        "OpenAI (DeepSeek, Mistral, Groq, OpenRouter, Claude, Custom), Gemini, Bilibili Index-Translate, DeepL"
+        "OpenAI (DeepSeek, Mistral, Groq, OpenRouter, AI/ML API, Claude, Custom), Gemini, Bilibili Index-Translate, DeepL"
     private val withLingva = "$withoutLingva, Lingva"
 
     @Test fun `the Add row leaves Lingva out while the list holds one`() {

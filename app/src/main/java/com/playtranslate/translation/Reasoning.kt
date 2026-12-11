@@ -158,6 +158,9 @@ object ReasoningControls {
                 OpenAiPreset.MISTRAL -> if (model in MISTRAL_REASONING_MODELS) MISTRAL else NONE
                 OpenAiPreset.GROQ -> groq(model)
                 OpenAiPreset.OPENROUTER -> facts?.let(::openRouterReported) ?: NONE
+                // Its catalog publishes no thinking options per model, and the
+                // fields it accepts differ by upstream: send nothing.
+                OpenAiPreset.AIMLAPI -> NONE
                 OpenAiPreset.CLAUDE -> facts?.let(::claudeReported) ?: claudeUnreported(model)
                 OpenAiPreset.INDEX_TRANSLATE -> INDEX_TRANSLATE
                 // A user-typed endpoint speaks a dialect we can't know.

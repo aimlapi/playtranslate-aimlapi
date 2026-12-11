@@ -181,6 +181,7 @@ Par défaut, la traduction passe par [Lingva](https://github.com/thedaviddelta/l
 - **Mistral** : [console.mistral.ai](https://console.mistral.ai/api-keys), avec choix du modèle dans l'application
 - **Groq** : [console.groq.com](https://console.groq.com/keys), avec choix du modèle dans l'application
 - **OpenRouter** : [openrouter.ai](https://openrouter.ai/keys), avec choix du modèle dans l'application
+- **AI/ML API** : [aimlapi.com](https://aimlapi.com/app/keys), avec choix du modèle dans l'application
 - **Claude** : [platform.claude.com](https://platform.claude.com/settings/keys), avec choix du modèle dans l'application
 - **Bilibili Index-Translate** : [index-translate.bilibili.com](https://github.com/bilibili/Index-Translate), gratuit et sans clé d'API. Ce service pourrait n'être que temporaire.
 - **Personnalisé** : tout autre serveur compatible avec l'API d'OpenAI ; saisissez l'URL de votre serveur dans le champ « URL personnalisée »

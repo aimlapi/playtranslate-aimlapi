@@ -181,6 +181,7 @@ Varsayılan olarak çeviri için [Lingva](https://github.com/thedaviddelta/lingv
 - **Mistral**: [console.mistral.ai](https://console.mistral.ai/api-keys) (modeli uygulama içinden seçin)
 - **Groq**: [console.groq.com](https://console.groq.com/keys) (modeli uygulama içinden seçin)
 - **OpenRouter**: [openrouter.ai](https://openrouter.ai/keys) (modeli uygulama içinden seçin)
+- **AI/ML API**: [aimlapi.com](https://aimlapi.com/app/keys) (modeli uygulama içinden seçin)
 - **Claude**: [platform.claude.com](https://platform.claude.com/settings/keys) (modeli uygulama içinden seçin)
 - **Bilibili Index-Translate**: [index-translate.bilibili.com](https://github.com/bilibili/Index-Translate) (ücretsiz, API anahtarı gerekmez, geçici olabilir)
 - **Özel**: OpenAI uyumlu başka herhangi bir uç nokta (**Özel URL** alanına sunucunuzun URL'sini girin)

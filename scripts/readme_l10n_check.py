@@ -43,7 +43,7 @@ BRANDS = [
     "PlayTranslate", "Anki", "AnkiDroid", "DeepL", "OpenAI", "Gemini", "DeepSeek",
     "Lingva", "Qwen", "Gemma", "Hunyuan", "Tencent", "Tatoeba", "Firefox Translations",
     "Bergamot", "ML Kit", "PaddleOCR", "Meiki", "Discord", "GitHub", "Migaku", "Lapis",
-    "JPMN", "Mistral", "Groq", "OpenRouter", "Claude", "Ko-fi", "Yomitan", "Ayn Thor",
+    "JPMN", "Mistral", "Groq", "OpenRouter", "AI/ML API", "Claude", "Ko-fi", "Yomitan", "Ayn Thor",
     "Bilibili", "Index-Translate",
 ]
 POINTER_LINKS = {REPO + "#credits", REPO + "/blob/main/LICENSE"}

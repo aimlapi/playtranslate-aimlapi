@@ -113,6 +113,7 @@ enum class OpenAiPreset(
     MISTRAL,
     GROQ,
     OPENROUTER,
+    AIMLAPI,
     CLAUDE,
     INDEX_TRANSLATE(account = AccountRequirement.NONE),
     CUSTOM;

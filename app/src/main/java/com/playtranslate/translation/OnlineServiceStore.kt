@@ -73,6 +73,13 @@ object OnlineServiceStore {
     const val OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
     const val OPENROUTER_KEY_PROBE_PATH = "/key"
 
+    /** AI/ML API serves chat-completions and /models under /v1. Like
+     *  OpenRouter's, its /models is public (200 with no key or a wrong one,
+     *  checked 2026-12-11), so the key check asks GET /key instead, which
+     *  401s without a valid key. */
+    const val AIMLAPI_BASE_URL = "https://api.aimlapi.com/v1"
+    const val AIMLAPI_KEY_PROBE_PATH = "/key"
+
     /** Anthropic's OpenAI-compatible layer shares the /v1 prefix with the
      *  native API: `/v1/chat/completions` takes the Claude key as a Bearer
      *  token, but there is no compatible `/v1/models`. That path is the

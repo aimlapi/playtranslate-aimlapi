@@ -68,6 +68,11 @@ class OpenAiPresetTableTest {
             "https://openrouter.ai/api/v1", "google/gemini-2.5-flash-lite", "OpenRouter",
             "https://openrouter.ai/keys", AccountRequirement.REQUIRED, true,
         ),
+        // Publishes no thinking options, so its page shows no row.
+        OpenAiPreset.AIMLAPI to Row(
+            "https://api.aimlapi.com/v1", "google/gemini-2.5-flash-lite", "AI/ML API",
+            "https://aimlapi.com/app/keys", AccountRequirement.REQUIRED, true,
+        ),
         OpenAiPreset.CLAUDE to Row(
             "https://api.anthropic.com/v1", "claude-haiku-4-5-20251001", "Claude",
             "https://platform.claude.com/settings/keys", AccountRequirement.REQUIRED, true,

@@ -2128,6 +2128,7 @@
     <string name="mistral_display_name" translatable="false">Mistral</string>
     <string name="groq_display_name" translatable="false">Groq</string>
     <string name="openrouter_display_name" translatable="false">OpenRouter</string>
+    <string name="aimlapi_display_name" translatable="false">AI/ML API</string>
     <string name="claude_display_name" translatable="false">Claude</string>
     <string name="index_translate_display_name" translatable="false">Bilibili Index-Translate</string>
     <string name="deepl_display_name" translatable="false">DeepL</string>

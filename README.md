@@ -181,6 +181,7 @@ By default, translation uses [Lingva](https://github.com/thedaviddelta/lingva-tr
 - **Mistral**: [console.mistral.ai](https://console.mistral.ai/api-keys) — pick a model at runtime
 - **Groq**: [console.groq.com](https://console.groq.com/keys) — pick a model at runtime
 - **OpenRouter**: [openrouter.ai](https://openrouter.ai/keys) — pick a model at runtime
+- **AI/ML API**: [aimlapi.com](https://aimlapi.com/app/keys) — pick a model at runtime
 - **Claude**: [platform.claude.com](https://platform.claude.com/settings/keys) — pick a model at runtime
 - **Bilibili Index-Translate**: [index-translate.bilibili.com](https://github.com/bilibili/Index-Translate) — free, no API key needed. May be temporary
 - **Custom**: any other OpenAI-compatible endpoint — point it at your own base URL

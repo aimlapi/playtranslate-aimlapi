@@ -181,6 +181,7 @@ PlayTranslateは、**26種類のゲームの言語**（画面から読み取れ�
 - **Mistral**：[console.mistral.ai](https://console.mistral.ai/api-keys)（モデルはアプリ内で選択）
 - **Groq**：[console.groq.com](https://console.groq.com/keys)（モデルはアプリ内で選択）
 - **OpenRouter**：[openrouter.ai](https://openrouter.ai/keys)（モデルはアプリ内で選択）
+- **AI/ML API**：[aimlapi.com](https://aimlapi.com/app/keys)（モデルはアプリ内で選択）
 - **Claude**：[platform.claude.com](https://platform.claude.com/settings/keys)（モデルはアプリ内で選択）
 - **Bilibili Index-Translate**：[index-translate.bilibili.com](https://github.com/bilibili/Index-Translate)（無料、APIキー不要、一時的な提供の可能性あり）
 - **カスタム**：その他のOpenAI互換エンドポイント（「カスタムURL」に独自のベースURLを入力）
